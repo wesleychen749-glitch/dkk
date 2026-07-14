@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Digital Auxilio Technologies</title>
+<meta name="description" content="Get in touch with Digital Auxilio Technologies for mobile app, web development and digital marketing projects. Offices in India, UK and USA.">
+<link rel="canonical" href="https://YOUR-USERNAME.github.io/digiauxilio-website/contact.html">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact Us | Digital Auxilio Technologies">
+<meta property="og:description" content="Get in touch with Digital Auxilio Technologies for mobile app, web development and digital marketing projects. Offices in India, UK and USA.">
+<meta property="og:url" content="https://YOUR-USERNAME.github.io/digiauxilio-website/contact.html">
+<meta property="og:site_name" content="Digital Auxilio Technologies">
+<meta property="og:image" content="https://YOUR-USERNAME.github.io/digiauxilio-website/assets/images/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="assets/images/favicon.png" type="image/png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Digital Auxilio Technologies",
+  "url": "https://YOUR-USERNAME.github.io/digiauxilio-website",
+  "logo": "https://YOUR-USERNAME.github.io/digiauxilio-website/assets/images/logo.png",
+  "sameAs": [
+    "https://www.linkedin.com/company/digiauxilio/",
+    "https://www.facebook.com/digiauxilio",
+    "https://x.com/digiauxilio_",
+    "https://www.instagram.com/digiauxilio/"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "E-523, Ganesh Glory 11, Jagatpur Road, Near BSNL Office",
+    "addressLocality": "Ahmedabad",
+    "addressRegion": "Gujarat",
+    "postalCode": "382470",
+    "addressCountry": "IN"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+91-8905989075",
+    "contactType": "customer service"
+  }
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="index.html" class="logo">
+      <span class="mark">DA</span>
+      Digital Auxilio
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+
+    <div class="nav-cta">
+      <span class="nav-phone">📞 +91 890 598 9075</span>
+      <a href="contact.html" class="btn btn-primary">Get Free Quote</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+    <h1>Let's talk about your project</h1>
+    <p style="color:var(--text-ondark-muted);max-width:560px;">Fill the form below or reach out directly — we typically reply within one business day.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split">
+
+    <!-- FORM -->
+    <div class="form-card">
+      <h2 style="font-size:24px;">Send us a message</h2>
+
+      <div id="formAlert" class="alert" style="display:none;"></div>
+
+      <!--
+        This form posts to Formspree so it works with NO backend on GitHub Pages.
+        1. Create a free form at https://formspree.io
+        2. Replace YOUR_FORM_ID below with your real endpoint ID
+        Until then, submitting will open a pre-filled email instead (see assets/js/script.js).
+      -->
+      <form id="contactForm" method="POST" action="https://formspree.io/f/YOUR_FORM_ID">
+        <div class="form-row">
+          <div class="field">
+            <label for="first_name">First name*</label>
+            <input type="text" id="first_name" name="first_name" required>
+          </div>
+          <div class="field">
+            <label for="last_name">Last name*</label>
+            <input type="text" id="last_name" name="last_name" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="email">Email*</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone">
+          </div>
+        </div>
+        <div class="field">
+          <label for="service">I'm interested in</label>
+          <select id="service" name="service">
+            <option>Mobile App Development</option>
+            <option>Web Development</option>
+            <option>E-commerce Development</option>
+            <option>UI/UX Design</option>
+            <option>Digital Marketing</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Message*</label>
+          <textarea id="message" name="message" required placeholder="Tell us a bit about your project..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+        <p class="form-note">By submitting, you agree to be contacted about your enquiry. We never share your details.</p>
+      </form>
+    </div>
+
+    <!-- INFO -->
+    <div>
+      <div class="contact-info-card">
+        <div class="contact-info-item">
+          <div class="ic">📍</div>
+          <div><h5>India (Head Office)</h5><p>E-523, Ganesh Glory 11, Jagatpur Road, Near BSNL Office, Ahmedabad, Gujarat 382470</p></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="ic">📞</div>
+          <div><h5>Call us</h5><p><a href="tel:+918905989075" style="color:#fff;">+91 890 598 9075</a> · <a href="tel:+916356684554" style="color:#fff;">+91 635 668 4554</a></p></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="ic">✉️</div>
+          <div><h5>Email us</h5><p><a href="mailto:info@digiauxilio.com" style="color:#fff;">info@digiauxilio.com</a></p></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="ic">🕘</div>
+          <div><h5>Working hours</h5><p>Mon–Sat, 9:30 AM – 6:30 PM IST</p></div>
+        </div>
+      </div>
+
+      <div class="office-tabs" style="margin-top:24px;">
+        <button class="office-tab active" data-office="india">🇮🇳 India</button>
+        <button class="office-tab" data-office="uk">🇬🇧 UK</button>
+        <button class="office-tab" data-office="usa">🇺🇸 USA</button>
+      </div>
+      <div class="office-panel" data-office="india" style="display:block;">
+        <p style="font-size:14.5px;color:var(--text-onlight-muted);">E-523, Ganesh Glory 11, Jagatpur Road, Near BSNL Office, Ahmedabad, Gujarat 382470</p>
+      </div>
+      <div class="office-panel" data-office="uk" style="display:none;">
+        <p style="font-size:14.5px;color:var(--text-onlight-muted);">7 Rutland Road, Forest Gate, London E7 8PH, United Kingdom</p>
+      </div>
+      <div class="office-panel" data-office="usa" style="display:none;">
+        <p style="font-size:14.5px;color:var(--text-onlight-muted);">A16-7 Madison Avenue, New York, United States 10016</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section class="section-tight" style="padding-top:0;">
+  <div class="container">
+    <div class="map-frame">
+      <iframe
+        src="https://www.google.com/maps?q=Ganesh+Glory+11+Jagatpur+Road+Ahmedabad&output=embed"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="Digital Auxilio office location map"></iframe>
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <a href="index.html" class="logo" style="margin-bottom:16px;">
+          <span class="mark">DA</span>
+          Digital Auxilio
+        </a>
+        <p style="max-width:280px;font-size:14.5px;">We design, build and scale mobile apps, websites and digital marketing systems for businesses across India, the UK and the USA.</p>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/company/digiauxilio/" aria-label="LinkedIn">in</a>
+          <a href="https://www.facebook.com/digiauxilio" aria-label="Facebook">f</a>
+          <a href="https://x.com/digiauxilio_" aria-label="X">x</a>
+          <a href="https://www.instagram.com/digiauxilio/" aria-label="Instagram">ig</a>
+        </div>
+      </div>
+
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>Services</h5>
+        <ul>
+          <li><a href="services.html#mobile-app">Mobile App Development</a></li>
+          <li><a href="services.html#web-dev">Web Development</a></li>
+          <li><a href="services.html#ecommerce">E-commerce Development</a></li>
+          <li><a href="services.html#marketing">Digital Marketing</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>Get in touch</h5>
+        <ul>
+          <li>📍 E-523, Ganesh Glory 11, Jagatpur Road, Ahmedabad, Gujarat 382470</li>
+          <li>📞 <a href="tel:+918905989075">+91 890 598 9075</a></li>
+          <li>✉️ <a href="mailto:info@digiauxilio.com">info@digiauxilio.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span id="copyrightYear">© Digital Auxilio Technologies. All rights reserved.</span>
+      <div>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-conditions.html">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/918905989075" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+
+<script>document.getElementById('copyrightYear').textContent = '© ' + new Date().getFullYear() + ' Digital Auxilio Technologies. All rights reserved.';</script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>
